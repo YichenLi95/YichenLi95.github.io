@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171915">
+  <meta name="referrer" content="no-referrer">
+  <title>游戏大厅 · LYC</title>
+  <style>
+    * { box-sizing:border-box }
+    html { color-scheme:dark; background:#171915; color:#f5f2e9 }
+    body { margin:0; font-family:"Source Sans 3","Microsoft YaHei",system-ui,sans-serif }
+    main { max-width:1150px; margin:auto; padding:clamp(32px,8vh,94px) clamp(18px,5vw,64px) 40px }
+    h1 { margin:0 0 28px; font:600 clamp(30px,5vw,52px)/1.2 "STIX Two Text","Songti SC",SimSun,serif; letter-spacing:.07em }
+    nav { display:grid; grid-template-columns:1fr 1fr; gap:clamp(10px,2.2vw,26px) }
+    a { min-width:0; display:flex; min-height:clamp(320px,60vh,535px); flex-direction:column; text-decoration:none; color:inherit;
+      background:#252d27; border:1px solid #62665b; border-radius:4px; overflow:hidden }
+    a:focus-visible { outline:3px solid #ffe197; outline-offset:4px }
+    .art { display:grid; place-items:center; flex:1; min-height:145px; overflow:hidden }
+    .pact .art { background:#303e38 url("https://lyc-stronghold.tail25ace8.ts.net/games/pact.webp") center 40% / cover no-repeat }
+    .cards { background:#352c3c; border-color:#74637c }
+    .cards .art { background:repeating-radial-gradient(ellipse at center,transparent 0 31px,#f0d69a0e 32px,transparent 33px 57px),#332a40 }
+    .cards img { width:clamp(90px,13vw,164px); height:auto; transform:rotate(-7deg); filter:drop-shadow(7px 10px 8px #130e1a60) }
+    .desc { padding:clamp(16px,2.8vw,30px); border-top:1px solid #ffffff26; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px 10px; align-items:center }
+    h2 { margin:0; font:650 clamp(24px,3vw,37px)/1.28 "STIX Two Text","Songti SC",SimSun,serif }
+    .arrow { grid-column:2; grid-row:1 / 3; font-size:28px; color:#eadab5; transition:transform .17s ease }
+    a:hover .arrow { transform:translateX(4px) }
+    p { grid-column:1; margin:0; color:#d5d1c8; line-height:1.55; font-size:14px }
+    @media(max-width:650px) {
+      main { padding-top:26px } h1 { margin-bottom:18px } nav { grid-template-columns:1fr; gap:14px }
+      a { min-height:212px } .art { min-height:116px } .cards img { width:88px } .desc { padding:13px 16px; gap:4px }
+    }
+    @media(prefers-reduced-motion:reduce) { .arrow { transition:none } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>游戏大厅</h1>
+    <nav aria-label="选择游戏">
+      <a class="pact" href="../stronghold_protocol/">
+        <div class="art" aria-hidden="true"></div>
+        <div class="desc"><h2>卫戍协议：盟约</h2><p>招募干员，和队友一起守住防线。</p><span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+      <a class="cards" href="../100-cards/">
+        <div class="art"><img src="https://lyc-stronghold.tail25ace8.ts.net/100-cards/icons/icon-256.png" alt="" width="256" height="256"></div>
+        <div class="desc"><h2>1000亿分之一</h2><p>拆开卡包，收集跨越时代的人物。</p><span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
